@@ -82,7 +82,7 @@ ABullet* ABasePawn::GetBulletFromPool()
 
 void ABullet::OnHit(UPrimitiveComponent* HitComponent, AActor* OtherActor, UPrimitiveComponent* OtherComp, FVector NormalImpulse, const FHitResult& Hit)
 {
-  ..........
+ 	 ..........
 	if (!BounceFrequency)
 	{
 		Deactivate();
@@ -100,7 +100,7 @@ void ABullet::OnHit(UPrimitiveComponent* HitComponent, AActor* OtherActor, UPrim
 
 void ABullet::Activate(FVector Location, FRotator Rotation, AActor* NewOwner)
 {
-  .......
+  	.......
 	bIsAvailable = false;
 	SetOwner(NewOwner);
 	SetActorLocationAndRotation(Location, Rotation);
@@ -137,7 +137,7 @@ void ABullet::Activate(FVector Location, FRotator Rotation, AActor* NewOwner)
 	{
 		UGameplayStatics::PlaySoundAtLocation(GetWorld(), LaunchSound, GetActorLocation());
 	}
-  ........
+  	........
 }
 
 void ABullet::Deactivate()
