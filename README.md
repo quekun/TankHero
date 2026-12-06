@@ -95,7 +95,7 @@ void ABullet::OnHit(UPrimitiveComponent* HitComponent, AActor* OtherActor, UPrim
 		}
 		return;
 	}
-  ...........
+  	...........
 }
 
 void ABullet::Activate(FVector Location, FRotator Rotation, AActor* NewOwner)
